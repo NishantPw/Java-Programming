@@ -1,0 +1,3 @@
+ if (arr[j] < arr[min_idx]) {
+                    min_idx = j;
+                }
